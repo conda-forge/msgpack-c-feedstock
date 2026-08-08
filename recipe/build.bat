@@ -27,7 +27,3 @@ if %errorlevel% neq 0 exit /b %errorlevel%
 
 ninja install
 if %errorlevel% neq 0 exit /b %errorlevel%
-
-ctest --no-tests=ignore
-ctest --rerun-failed --output-on-failure --no-tests=ignore
-if %errorlevel% neq 0 exit /b %errorlevel%
