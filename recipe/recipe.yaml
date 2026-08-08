@@ -18,6 +18,9 @@ outputs:
   - package:
       name: libmsgpack-c
       version: ${{ version }}
+    build:
+      script:
+        file: build
     requirements:
       build:
         - ${{ compiler('c') }}
@@ -53,6 +56,9 @@ outputs:
   - package:
       name: libmsgpack-c-static
       version: ${{ version }}
+    build:
+      script:
+        file: build
     requirements:
       build:
         - ${{ compiler('c') }}
