@@ -1,7 +1,7 @@
 context:
   name: msgpack-c
   version: "6.1.0"
-  build_number: 6
+  build_number: 7
 
 recipe:
   name: msgpack-c-split
@@ -80,7 +80,7 @@ outputs:
       version: ${{ version }}
     build:
       script:
-          - echo "Empty build section"
+        - echo "Empty build section"
     requirements:
       run_exports:
         - ${{ pin_subpackage('libmsgpack-c', upper_bound='x') }}
